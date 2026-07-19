@@ -5,6 +5,8 @@ Connect your Garmin watch data to Claude Desktop. This is a lightweight
 Claude answer questions like *"How did I sleep last night?"* or *"Summarize
 my workouts this week"* using your real Garmin Connect data.
 
+![Claude Desktop answering a weekly health summary question with Garmin data](screenshot.png)
+
 ## Tools
 
 | Tool | What it returns |
